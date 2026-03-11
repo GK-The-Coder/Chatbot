@@ -48,3 +48,13 @@ if prompt:
     st.session_state.messages.append(
         {"role": "assistant", "content": response.content}
     )
+
+    st.markdown(
+    """
+    <hr>
+    <div style='text-align: center; font-size: 14px;'>
+        © 2026 GK-The-Coder. All Rights Reserved.
+    </div>
+    """,
+    unsafe_allow_html=True
+)
